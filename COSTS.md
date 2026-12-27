@@ -16,7 +16,7 @@ In the other 12 cases with three previous rounds, allowing one extra repeat gave
 
 ## Checking the counts
 
-I used [Ryser’s formula](https://www.wisdom.weizmann.ac.il/~feige/Algs2014/lecture12permanent.pdf#page=2) to count draws independently of the pairing code. Each possible team and position gets a weight of $x^c$, where $c$ is its cost. An illegal assignment gets zero. Multiplying the weights for a draw adds the costs in the exponent. Summing over all assignments gives a polynomial whose coefficients count draws at each cost.
+I used [Ryser’s formula](https://mathworld.wolfram.com/RyserFormula.html) to count draws independently of the pairing code. Each possible team and position gets a weight of $x^c$, where $c$ is its cost. An illegal assignment gets zero. Multiplying the weights for a draw adds the costs in the exponent. Summing over all assignments gives a polynomial whose coefficients count draws at each cost.
 
 The code uses an integer base larger than $n!$ to keep those counts separate. It also removes duplicates that differ only in room numbers. For up to eight teams it checks the answers by trying every seating order.
 

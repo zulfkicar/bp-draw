@@ -49,7 +49,7 @@ Library: [bpdraw.py](bpdraw.py) exposes `state = {name: Team() for name in names
 
 An assignment costs one point for every previous use of that speaking position by the same team. For example, assigning a team Opening Government for the third time costs two. The aim is to minimise the total across the current round.
 
-[WUDC Constitution](https://www.worlddebating.org/constitution) ([live text](https://docs.google.com/document/d/19Hk8imODwOIr6zLCUUwqpAhSamoSqmL0ZdoeemY_XD0/edit), consulted 26 December 2026), §§34–36: random opening, then descending team-point pools through round nine. The rules here give priority to the fewest previous promotions when filling a room from the next score group. The model uses team points, past promotions and positions. It assumes a fixed roster and does not use speaker marks, institutions or previous opponents.
+[WUDC Constitution](https://www.worlddebating.org/constitution) (consulted 26 December 2026), §§34–36: random opening, then descending team-point pools through round nine. The rules here give priority to the fewest previous promotions when filling a room from the next score group. The model uses team points, past promotions and positions. It assumes a fixed roster and does not use speaker marks, institutions or previous opponents.
 
 ```text
 Order by descending points, then ascending prior promotions.

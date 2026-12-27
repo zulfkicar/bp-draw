@@ -1,0 +1,3 @@
+# Multiroom supplement before Monte Carlo
+
+The frozen generated histories all have one room per pool. Only 801, 1602 and 1603 allow promotion to vary at the optimum. Add the first two 16-team, three-round histories from seeds 2001 through 2100 with at least two rooms in a pool and one nonconstant co-room probability. Select using only eligibility and exact support. Report separately, never include in size aggregates. Also rerun 1602 with reversed names because the preselected 1601 has no promotion variation. Use the same event definitions. Include whole-draw frequencies through 16 but avoid sampled TV. For large fields store summary concentration and selected events only.

@@ -1,0 +1,172 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 928 416" width="928" height="416" role="img" aria-labelledby="title desc">
+<title id="title">Position costs for round two</title>
+<desc id="desc">The rows are teams. Columns are four positions in each of two rooms. One means the team has already used the position. All eight selected assignments cost zero. No team can cross between the two score pools in this example.</desc>
+<rect x="0" y="0" width="928" height="416" rx="0" fill="white" stroke="none" stroke-width="1"/>
+<text x="20" y="32" text-anchor="start" font-size="20" font-family="Arial, Liberation Sans, sans-serif" fill="#123459" font-weight="bold">Team</text>
+<text x="111" y="32" text-anchor="start" font-size="20" font-family="Arial, Liberation Sans, sans-serif" fill="#123459" font-weight="bold">Points</text>
+<text x="228" y="32" text-anchor="start" font-size="20" font-family="Arial, Liberation Sans, sans-serif" fill="#123459" font-weight="bold">Room 1</text>
+<text x="474" y="32" text-anchor="start" font-size="20" font-family="Arial, Liberation Sans, sans-serif" fill="#123459" font-weight="bold">Room 2</text>
+<text x="737" y="32" text-anchor="start" font-size="20" font-family="Arial, Liberation Sans, sans-serif" fill="#123459" font-weight="bold">How to read it</text>
+<text x="250" y="68" text-anchor="middle" font-size="17" font-family="Arial, Liberation Sans, sans-serif" fill="#005c97" font-weight="bold">OG</text>
+<text x="306" y="68" text-anchor="middle" font-size="17" font-family="Arial, Liberation Sans, sans-serif" fill="#005c97" font-weight="bold">OO</text>
+<text x="362" y="68" text-anchor="middle" font-size="17" font-family="Arial, Liberation Sans, sans-serif" fill="#005c97" font-weight="bold">CG</text>
+<text x="418" y="68" text-anchor="middle" font-size="17" font-family="Arial, Liberation Sans, sans-serif" fill="#005c97" font-weight="bold">CO</text>
+<text x="496" y="68" text-anchor="middle" font-size="17" font-family="Arial, Liberation Sans, sans-serif" fill="#005c97" font-weight="bold">OG</text>
+<text x="552" y="68" text-anchor="middle" font-size="17" font-family="Arial, Liberation Sans, sans-serif" fill="#005c97" font-weight="bold">OO</text>
+<text x="608" y="68" text-anchor="middle" font-size="17" font-family="Arial, Liberation Sans, sans-serif" fill="#005c97" font-weight="bold">CG</text>
+<text x="664" y="68" text-anchor="middle" font-size="17" font-family="Arial, Liberation Sans, sans-serif" fill="#005c97" font-weight="bold">CO</text>
+<text x="21" y="102" text-anchor="start" font-size="19" font-family="Consolas, Liberation Mono, monospace" fill="#123459">T003</text>
+<text x="140" y="102" text-anchor="middle" font-size="18" font-family="Arial, Liberation Sans, sans-serif" fill="#123459">3</text>
+<rect x="224" y="78" width="52" height="33" rx="0" fill="#e1eff9" stroke="none" stroke-width="1"/>
+<text x="250" y="101" text-anchor="middle" font-size="18" font-family="Arial, Liberation Sans, sans-serif" fill="#123459">1</text>
+<rect x="280" y="78" width="52" height="33" rx="0" fill="#e1eff9" stroke="none" stroke-width="1"/>
+<text x="306" y="101" text-anchor="middle" font-size="18" font-family="Arial, Liberation Sans, sans-serif" fill="#123459">0</text>
+<rect x="336" y="78" width="52" height="33" rx="0" fill="#005c97" stroke="none" stroke-width="1"/>
+<text x="362" y="101" text-anchor="middle" font-size="18" font-family="Arial, Liberation Sans, sans-serif" fill="white" font-weight="bold">0</text>
+<rect x="392" y="78" width="52" height="33" rx="0" fill="#e1eff9" stroke="none" stroke-width="1"/>
+<text x="418" y="101" text-anchor="middle" font-size="18" font-family="Arial, Liberation Sans, sans-serif" fill="#123459">0</text>
+<rect x="470" y="78" width="52" height="33" rx="0" fill="#f2f3f5" stroke="none" stroke-width="1"/>
+<text x="496" y="101" text-anchor="middle" font-size="18" font-family="Arial, Liberation Sans, sans-serif" fill="#627183">–</text>
+<rect x="526" y="78" width="52" height="33" rx="0" fill="#f2f3f5" stroke="none" stroke-width="1"/>
+<text x="552" y="101" text-anchor="middle" font-size="18" font-family="Arial, Liberation Sans, sans-serif" fill="#627183">–</text>
+<rect x="582" y="78" width="52" height="33" rx="0" fill="#f2f3f5" stroke="none" stroke-width="1"/>
+<text x="608" y="101" text-anchor="middle" font-size="18" font-family="Arial, Liberation Sans, sans-serif" fill="#627183">–</text>
+<rect x="638" y="78" width="52" height="33" rx="0" fill="#f2f3f5" stroke="none" stroke-width="1"/>
+<text x="664" y="101" text-anchor="middle" font-size="18" font-family="Arial, Liberation Sans, sans-serif" fill="#627183">–</text>
+<text x="21" y="138" text-anchor="start" font-size="19" font-family="Consolas, Liberation Mono, monospace" fill="#123459">T008</text>
+<text x="140" y="138" text-anchor="middle" font-size="18" font-family="Arial, Liberation Sans, sans-serif" fill="#123459">3</text>
+<rect x="224" y="114" width="52" height="33" rx="0" fill="#005c97" stroke="none" stroke-width="1"/>
+<text x="250" y="137" text-anchor="middle" font-size="18" font-family="Arial, Liberation Sans, sans-serif" fill="white" font-weight="bold">0</text>
+<rect x="280" y="114" width="52" height="33" rx="0" fill="#e1eff9" stroke="none" stroke-width="1"/>
+<text x="306" y="137" text-anchor="middle" font-size="18" font-family="Arial, Liberation Sans, sans-serif" fill="#123459">0</text>
+<rect x="336" y="114" width="52" height="33" rx="0" fill="#e1eff9" stroke="none" stroke-width="1"/>
+<text x="362" y="137" text-anchor="middle" font-size="18" font-family="Arial, Liberation Sans, sans-serif" fill="#123459">0</text>
+<rect x="392" y="114" width="52" height="33" rx="0" fill="#e1eff9" stroke="none" stroke-width="1"/>
+<text x="418" y="137" text-anchor="middle" font-size="18" font-family="Arial, Liberation Sans, sans-serif" fill="#123459">1</text>
+<rect x="470" y="114" width="52" height="33" rx="0" fill="#f2f3f5" stroke="none" stroke-width="1"/>
+<text x="496" y="137" text-anchor="middle" font-size="18" font-family="Arial, Liberation Sans, sans-serif" fill="#627183">–</text>
+<rect x="526" y="114" width="52" height="33" rx="0" fill="#f2f3f5" stroke="none" stroke-width="1"/>
+<text x="552" y="137" text-anchor="middle" font-size="18" font-family="Arial, Liberation Sans, sans-serif" fill="#627183">–</text>
+<rect x="582" y="114" width="52" height="33" rx="0" fill="#f2f3f5" stroke="none" stroke-width="1"/>
+<text x="608" y="137" text-anchor="middle" font-size="18" font-family="Arial, Liberation Sans, sans-serif" fill="#627183">–</text>
+<rect x="638" y="114" width="52" height="33" rx="0" fill="#f2f3f5" stroke="none" stroke-width="1"/>
+<text x="664" y="137" text-anchor="middle" font-size="18" font-family="Arial, Liberation Sans, sans-serif" fill="#627183">–</text>
+<text x="21" y="174" text-anchor="start" font-size="19" font-family="Consolas, Liberation Mono, monospace" fill="#123459">T002</text>
+<text x="140" y="174" text-anchor="middle" font-size="18" font-family="Arial, Liberation Sans, sans-serif" fill="#123459">2</text>
+<rect x="224" y="150" width="52" height="33" rx="0" fill="#e1eff9" stroke="none" stroke-width="1"/>
+<text x="250" y="173" text-anchor="middle" font-size="18" font-family="Arial, Liberation Sans, sans-serif" fill="#123459">1</text>
+<rect x="280" y="150" width="52" height="33" rx="0" fill="#e1eff9" stroke="none" stroke-width="1"/>
+<text x="306" y="173" text-anchor="middle" font-size="18" font-family="Arial, Liberation Sans, sans-serif" fill="#123459">0</text>
+<rect x="336" y="150" width="52" height="33" rx="0" fill="#e1eff9" stroke="none" stroke-width="1"/>
+<text x="362" y="173" text-anchor="middle" font-size="18" font-family="Arial, Liberation Sans, sans-serif" fill="#123459">0</text>
+<rect x="392" y="150" width="52" height="33" rx="0" fill="#005c97" stroke="none" stroke-width="1"/>
+<text x="418" y="173" text-anchor="middle" font-size="18" font-family="Arial, Liberation Sans, sans-serif" fill="white" font-weight="bold">0</text>
+<rect x="470" y="150" width="52" height="33" rx="0" fill="#f2f3f5" stroke="none" stroke-width="1"/>
+<text x="496" y="173" text-anchor="middle" font-size="18" font-family="Arial, Liberation Sans, sans-serif" fill="#627183">–</text>
+<rect x="526" y="150" width="52" height="33" rx="0" fill="#f2f3f5" stroke="none" stroke-width="1"/>
+<text x="552" y="173" text-anchor="middle" font-size="18" font-family="Arial, Liberation Sans, sans-serif" fill="#627183">–</text>
+<rect x="582" y="150" width="52" height="33" rx="0" fill="#f2f3f5" stroke="none" stroke-width="1"/>
+<text x="608" y="173" text-anchor="middle" font-size="18" font-family="Arial, Liberation Sans, sans-serif" fill="#627183">–</text>
+<rect x="638" y="150" width="52" height="33" rx="0" fill="#f2f3f5" stroke="none" stroke-width="1"/>
+<text x="664" y="173" text-anchor="middle" font-size="18" font-family="Arial, Liberation Sans, sans-serif" fill="#627183">–</text>
+<text x="21" y="210" text-anchor="start" font-size="19" font-family="Consolas, Liberation Mono, monospace" fill="#123459">T007</text>
+<text x="140" y="210" text-anchor="middle" font-size="18" font-family="Arial, Liberation Sans, sans-serif" fill="#123459">2</text>
+<rect x="224" y="186" width="52" height="33" rx="0" fill="#e1eff9" stroke="none" stroke-width="1"/>
+<text x="250" y="209" text-anchor="middle" font-size="18" font-family="Arial, Liberation Sans, sans-serif" fill="#123459">0</text>
+<rect x="280" y="186" width="52" height="33" rx="0" fill="#005c97" stroke="none" stroke-width="1"/>
+<text x="306" y="209" text-anchor="middle" font-size="18" font-family="Arial, Liberation Sans, sans-serif" fill="white" font-weight="bold">0</text>
+<rect x="336" y="186" width="52" height="33" rx="0" fill="#e1eff9" stroke="none" stroke-width="1"/>
+<text x="362" y="209" text-anchor="middle" font-size="18" font-family="Arial, Liberation Sans, sans-serif" fill="#123459">0</text>
+<rect x="392" y="186" width="52" height="33" rx="0" fill="#e1eff9" stroke="none" stroke-width="1"/>
+<text x="418" y="209" text-anchor="middle" font-size="18" font-family="Arial, Liberation Sans, sans-serif" fill="#123459">1</text>
+<rect x="470" y="186" width="52" height="33" rx="0" fill="#f2f3f5" stroke="none" stroke-width="1"/>
+<text x="496" y="209" text-anchor="middle" font-size="18" font-family="Arial, Liberation Sans, sans-serif" fill="#627183">–</text>
+<rect x="526" y="186" width="52" height="33" rx="0" fill="#f2f3f5" stroke="none" stroke-width="1"/>
+<text x="552" y="209" text-anchor="middle" font-size="18" font-family="Arial, Liberation Sans, sans-serif" fill="#627183">–</text>
+<rect x="582" y="186" width="52" height="33" rx="0" fill="#f2f3f5" stroke="none" stroke-width="1"/>
+<text x="608" y="209" text-anchor="middle" font-size="18" font-family="Arial, Liberation Sans, sans-serif" fill="#627183">–</text>
+<rect x="638" y="186" width="52" height="33" rx="0" fill="#f2f3f5" stroke="none" stroke-width="1"/>
+<text x="664" y="209" text-anchor="middle" font-size="18" font-family="Arial, Liberation Sans, sans-serif" fill="#627183">–</text>
+<text x="21" y="258" text-anchor="start" font-size="19" font-family="Consolas, Liberation Mono, monospace" fill="#123459">T005</text>
+<text x="140" y="258" text-anchor="middle" font-size="18" font-family="Arial, Liberation Sans, sans-serif" fill="#123459">1</text>
+<rect x="224" y="234" width="52" height="33" rx="0" fill="#f2f3f5" stroke="none" stroke-width="1"/>
+<text x="250" y="257" text-anchor="middle" font-size="18" font-family="Arial, Liberation Sans, sans-serif" fill="#627183">–</text>
+<rect x="280" y="234" width="52" height="33" rx="0" fill="#f2f3f5" stroke="none" stroke-width="1"/>
+<text x="306" y="257" text-anchor="middle" font-size="18" font-family="Arial, Liberation Sans, sans-serif" fill="#627183">–</text>
+<rect x="336" y="234" width="52" height="33" rx="0" fill="#f2f3f5" stroke="none" stroke-width="1"/>
+<text x="362" y="257" text-anchor="middle" font-size="18" font-family="Arial, Liberation Sans, sans-serif" fill="#627183">–</text>
+<rect x="392" y="234" width="52" height="33" rx="0" fill="#f2f3f5" stroke="none" stroke-width="1"/>
+<text x="418" y="257" text-anchor="middle" font-size="18" font-family="Arial, Liberation Sans, sans-serif" fill="#627183">–</text>
+<rect x="470" y="234" width="52" height="33" rx="0" fill="#e1eff9" stroke="none" stroke-width="1"/>
+<text x="496" y="257" text-anchor="middle" font-size="18" font-family="Arial, Liberation Sans, sans-serif" fill="#123459">0</text>
+<rect x="526" y="234" width="52" height="33" rx="0" fill="#005c97" stroke="none" stroke-width="1"/>
+<text x="552" y="257" text-anchor="middle" font-size="18" font-family="Arial, Liberation Sans, sans-serif" fill="white" font-weight="bold">0</text>
+<rect x="582" y="234" width="52" height="33" rx="0" fill="#e1eff9" stroke="none" stroke-width="1"/>
+<text x="608" y="257" text-anchor="middle" font-size="18" font-family="Arial, Liberation Sans, sans-serif" fill="#123459">1</text>
+<rect x="638" y="234" width="52" height="33" rx="0" fill="#e1eff9" stroke="none" stroke-width="1"/>
+<text x="664" y="257" text-anchor="middle" font-size="18" font-family="Arial, Liberation Sans, sans-serif" fill="#123459">0</text>
+<text x="21" y="294" text-anchor="start" font-size="19" font-family="Consolas, Liberation Mono, monospace" fill="#123459">T006</text>
+<text x="140" y="294" text-anchor="middle" font-size="18" font-family="Arial, Liberation Sans, sans-serif" fill="#123459">1</text>
+<rect x="224" y="270" width="52" height="33" rx="0" fill="#f2f3f5" stroke="none" stroke-width="1"/>
+<text x="250" y="293" text-anchor="middle" font-size="18" font-family="Arial, Liberation Sans, sans-serif" fill="#627183">–</text>
+<rect x="280" y="270" width="52" height="33" rx="0" fill="#f2f3f5" stroke="none" stroke-width="1"/>
+<text x="306" y="293" text-anchor="middle" font-size="18" font-family="Arial, Liberation Sans, sans-serif" fill="#627183">–</text>
+<rect x="336" y="270" width="52" height="33" rx="0" fill="#f2f3f5" stroke="none" stroke-width="1"/>
+<text x="362" y="293" text-anchor="middle" font-size="18" font-family="Arial, Liberation Sans, sans-serif" fill="#627183">–</text>
+<rect x="392" y="270" width="52" height="33" rx="0" fill="#f2f3f5" stroke="none" stroke-width="1"/>
+<text x="418" y="293" text-anchor="middle" font-size="18" font-family="Arial, Liberation Sans, sans-serif" fill="#627183">–</text>
+<rect x="470" y="270" width="52" height="33" rx="0" fill="#e1eff9" stroke="none" stroke-width="1"/>
+<text x="496" y="293" text-anchor="middle" font-size="18" font-family="Arial, Liberation Sans, sans-serif" fill="#123459">0</text>
+<rect x="526" y="270" width="52" height="33" rx="0" fill="#e1eff9" stroke="none" stroke-width="1"/>
+<text x="552" y="293" text-anchor="middle" font-size="18" font-family="Arial, Liberation Sans, sans-serif" fill="#123459">1</text>
+<rect x="582" y="270" width="52" height="33" rx="0" fill="#e1eff9" stroke="none" stroke-width="1"/>
+<text x="608" y="293" text-anchor="middle" font-size="18" font-family="Arial, Liberation Sans, sans-serif" fill="#123459">0</text>
+<rect x="638" y="270" width="52" height="33" rx="0" fill="#005c97" stroke="none" stroke-width="1"/>
+<text x="664" y="293" text-anchor="middle" font-size="18" font-family="Arial, Liberation Sans, sans-serif" fill="white" font-weight="bold">0</text>
+<text x="21" y="330" text-anchor="start" font-size="19" font-family="Consolas, Liberation Mono, monospace" fill="#123459">T001</text>
+<text x="140" y="330" text-anchor="middle" font-size="18" font-family="Arial, Liberation Sans, sans-serif" fill="#123459">0</text>
+<rect x="224" y="306" width="52" height="33" rx="0" fill="#f2f3f5" stroke="none" stroke-width="1"/>
+<text x="250" y="329" text-anchor="middle" font-size="18" font-family="Arial, Liberation Sans, sans-serif" fill="#627183">–</text>
+<rect x="280" y="306" width="52" height="33" rx="0" fill="#f2f3f5" stroke="none" stroke-width="1"/>
+<text x="306" y="329" text-anchor="middle" font-size="18" font-family="Arial, Liberation Sans, sans-serif" fill="#627183">–</text>
+<rect x="336" y="306" width="52" height="33" rx="0" fill="#f2f3f5" stroke="none" stroke-width="1"/>
+<text x="362" y="329" text-anchor="middle" font-size="18" font-family="Arial, Liberation Sans, sans-serif" fill="#627183">–</text>
+<rect x="392" y="306" width="52" height="33" rx="0" fill="#f2f3f5" stroke="none" stroke-width="1"/>
+<text x="418" y="329" text-anchor="middle" font-size="18" font-family="Arial, Liberation Sans, sans-serif" fill="#627183">–</text>
+<rect x="470" y="306" width="52" height="33" rx="0" fill="#e1eff9" stroke="none" stroke-width="1"/>
+<text x="496" y="329" text-anchor="middle" font-size="18" font-family="Arial, Liberation Sans, sans-serif" fill="#123459">0</text>
+<rect x="526" y="306" width="52" height="33" rx="0" fill="#e1eff9" stroke="none" stroke-width="1"/>
+<text x="552" y="329" text-anchor="middle" font-size="18" font-family="Arial, Liberation Sans, sans-serif" fill="#123459">1</text>
+<rect x="582" y="306" width="52" height="33" rx="0" fill="#005c97" stroke="none" stroke-width="1"/>
+<text x="608" y="329" text-anchor="middle" font-size="18" font-family="Arial, Liberation Sans, sans-serif" fill="white" font-weight="bold">0</text>
+<rect x="638" y="306" width="52" height="33" rx="0" fill="#e1eff9" stroke="none" stroke-width="1"/>
+<text x="664" y="329" text-anchor="middle" font-size="18" font-family="Arial, Liberation Sans, sans-serif" fill="#123459">0</text>
+<text x="21" y="366" text-anchor="start" font-size="19" font-family="Consolas, Liberation Mono, monospace" fill="#123459">T004</text>
+<text x="140" y="366" text-anchor="middle" font-size="18" font-family="Arial, Liberation Sans, sans-serif" fill="#123459">0</text>
+<rect x="224" y="342" width="52" height="33" rx="0" fill="#f2f3f5" stroke="none" stroke-width="1"/>
+<text x="250" y="365" text-anchor="middle" font-size="18" font-family="Arial, Liberation Sans, sans-serif" fill="#627183">–</text>
+<rect x="280" y="342" width="52" height="33" rx="0" fill="#f2f3f5" stroke="none" stroke-width="1"/>
+<text x="306" y="365" text-anchor="middle" font-size="18" font-family="Arial, Liberation Sans, sans-serif" fill="#627183">–</text>
+<rect x="336" y="342" width="52" height="33" rx="0" fill="#f2f3f5" stroke="none" stroke-width="1"/>
+<text x="362" y="365" text-anchor="middle" font-size="18" font-family="Arial, Liberation Sans, sans-serif" fill="#627183">–</text>
+<rect x="392" y="342" width="52" height="33" rx="0" fill="#f2f3f5" stroke="none" stroke-width="1"/>
+<text x="418" y="365" text-anchor="middle" font-size="18" font-family="Arial, Liberation Sans, sans-serif" fill="#627183">–</text>
+<rect x="470" y="342" width="52" height="33" rx="0" fill="#005c97" stroke="none" stroke-width="1"/>
+<text x="496" y="365" text-anchor="middle" font-size="18" font-family="Arial, Liberation Sans, sans-serif" fill="white" font-weight="bold">0</text>
+<rect x="526" y="342" width="52" height="33" rx="0" fill="#e1eff9" stroke="none" stroke-width="1"/>
+<text x="552" y="365" text-anchor="middle" font-size="18" font-family="Arial, Liberation Sans, sans-serif" fill="#123459">0</text>
+<rect x="582" y="342" width="52" height="33" rx="0" fill="#e1eff9" stroke="none" stroke-width="1"/>
+<text x="608" y="365" text-anchor="middle" font-size="18" font-family="Arial, Liberation Sans, sans-serif" fill="#123459">1</text>
+<rect x="638" y="342" width="52" height="33" rx="0" fill="#e1eff9" stroke="none" stroke-width="1"/>
+<text x="664" y="365" text-anchor="middle" font-size="18" font-family="Arial, Liberation Sans, sans-serif" fill="#123459">0</text>
+<rect x="738" y="89" width="21" height="21" rx="0" fill="#005c97" stroke="none" stroke-width="1"/>
+<text x="769" y="106" text-anchor="start" font-size="17" font-family="Arial, Liberation Sans, sans-serif" fill="#162d4c">Chosen seat</text>
+<rect x="738" y="128" width="21" height="21" rx="0" fill="#e1eff9" stroke="none" stroke-width="1"/>
+<text x="769" y="145" text-anchor="start" font-size="17" font-family="Arial, Liberation Sans, sans-serif" fill="#162d4c">Eligible</text>
+<rect x="738" y="167" width="21" height="21" rx="0" fill="#f2f3f5" stroke="none" stroke-width="1"/>
+<text x="769" y="184" text-anchor="start" font-size="17" font-family="Arial, Liberation Sans, sans-serif" fill="#162d4c">Other room</text>
+<text x="738" y="246" text-anchor="start" font-size="17" font-family="Arial, Liberation Sans, sans-serif" fill="#123459">0   New position</text>
+<text x="738" y="277" text-anchor="start" font-size="17" font-family="Arial, Liberation Sans, sans-serif" fill="#123459">1   Used once</text>
+<text x="738" y="308" text-anchor="start" font-size="17" font-family="Arial, Liberation Sans, sans-serif" fill="#123459">–   Not eligible</text>
+<text x="738" y="372" text-anchor="start" font-size="21" font-family="Arial, Liberation Sans, sans-serif" fill="#005c97" font-weight="bold">Total cost: 0</text>
+</svg>

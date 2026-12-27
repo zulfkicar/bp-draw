@@ -1,0 +1,5 @@
+# Feasibility checkpoint
+
+The first checks used Python 3.13.7 and the two solvers included here. Run python oracle.py and python -m unittest -q. All 13 inherited tests passed before extension. ABCD is a previously inspected illustration. BADC, CDAB and DCBA received 32 each under Hungarian and 56 under compact, the other six derangements 80 and 68 respectively. All eligible position counts were 192 as expected. The exact swap masses are 1/6 and 7/24 versus uniform 1/3. Equal independent row and column orderings are the input measure, not a sweep of seeds.
+
+For the two-by-two table, choosing k of the first two names for column one forces 2-k from the second pair. Permuting both columns gives 4 times the squared binomial coefficient, hence 4,16,4. Blank eight has 40320 labelled assignments and 20160 canonical draws, each with multiplicity two and varying partners. In example.csv the two pools each contain one room, yielding 576 eligible assignments and 64 optima at zero, all multiplicity one. No discrepancy. See the [study design](DESIGN.md). Fixed partners alone would make claims about opponent exposure unconvincing.

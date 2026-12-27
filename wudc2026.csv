@@ -1,0 +1,10 @@
+round,teams,short_history,pool_legal,priority,recorded,optimal,profiles,targets,paths,routes
+1,320,0,True,True,0,0,1,4,4,4
+2,320,1,True,True,0,0,17,16,31,88
+3,324,8,True,True,0,0,45,28,75,232
+4,324,9,True,True,22,22,49,40,79,312
+5,324,9,True,True,293,293,45,52,94,280
+6,324,9,True,False,316,316,77,56,122,484
+7,324,9,True,False,320,320,109,60,154,676
+8,324,9,True,False,349,350,83,64,116,500
+9,324,10,False,,609,610,55,68,114,300

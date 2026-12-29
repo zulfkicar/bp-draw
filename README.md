@@ -2,17 +2,9 @@
 
 A British Parliamentary debate has four teams, each in a different speaking position. Organisers try to put teams on similar scores together and give them a mix of positions over the tournament. These goals can conflict. If the top score group has only three teams, the choice of a fourth team from the group below can force someone to repeat a position.
 
-BP Draw reads a tournament CSV, assigns the next round and checks draws made by hand or by another program. For smaller tournaments it can also count every draw with the lowest cost and give each one an equal chance of being chosen.
+I built BP Draw to choose rooms and speaking positions together. In 96 simulated rounds, this reduced the cost of repeating positions by **7.4%** compared with filling the rooms first. I then looked at a different question: when several draws are equally good, what happens to two teams tied for the last place in the top room?
 
-## Run a round
-
-With Python 3.13, run this from the repository directory. No packages are required.
-
-```sh
-python engine.py fixture --teams 8 --rounds 1 --seed 7 | python engine.py pair --seed 7 | python engine.py check --strict --seed 7
-```
-
-This generates one completed round, adds a second and checks both. In round two, all eight teams change positions. To use your own results, follow the [CSV format](METHODS.md#tournament-file) in [example.csv](example.csv). For a single portable file, run `python bundle.py` and use `python bpdraw.pyz` in place of `python engine.py`.
+[Run a round](#run-a-round) · [Tournament format](METHODS.md#tournament-file) · [Counting optimal draws](FINDINGS.md)
 
 ## Choosing rooms and positions together
 
@@ -33,7 +25,24 @@ Balancing positions does not guarantee fewer repeat opponents. In the 64-team si
 
 In [one eight-team tournament](tie.csv), teams T00 and T02 both had six points and had moved up twice. One had to join the top room. Of 1,152 legal draws, only ten had the minimum cost of four. **Four moved T00 up and six moved T02 up.** The difference came from the number of ways to seat the *other* room.
 
+| Team moving up | Ways to seat the top room | Ways to seat the other room | Minimum-cost draws |
+|---|---:|---:|---:|
+| T00 | 2 | 2 | 4 |
+| T02 | 1 | 6 | 6 |
+
+When T02 moves up, three seats in the other room can be filled in any order. That gives six ways to complete the draw. If we sample the ten draws uniformly, T02 moves up 60% of the time. Flipping a coin between the teams first would answer a different question.
+
 ![A coin flip between two teams gives each a 50 percent chance but unequal chances to the ten draws. Choosing uniformly among draws gives the teams 40 and 60 percent.](method.svg)
+
+## Run a round
+
+With Python 3.13, run this from the repository directory. No packages are required.
+
+```sh
+python engine.py fixture --teams 8 --rounds 1 --seed 7 | python engine.py pair --seed 7 | python engine.py check --strict --seed 7
+```
+
+This generates one completed round, adds a second and checks both. In round two, all eight teams change positions. To use your own results, follow the [CSV format](METHODS.md#tournament-file) in [example.csv](example.csv). For a single portable file, run `python bundle.py` and use `python bpdraw.pyz` in place of `python engine.py`.
 
 To count the draws or take a sample, run:
 
